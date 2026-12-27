@@ -32,7 +32,7 @@
   <!-- HTTP APIs -->
   <rect x="680" y="90" width="320" height="66" rx="8" fill="#fff" stroke="#2E5C8A" stroke-width="1.5"/>
   <text x="840" y="116" text-anchor="middle" font-size="14" font-weight="600" fill="#1a2a38">HTTP APIs · per-service JWT auth</text>
-  <text x="840" y="134" text-anchor="middle" font-size="11" fill="#5b6b7a">account · recipes · shopping · meal plans · ask</text>
+  <text x="840" y="134" text-anchor="middle" font-size="11" fill="#5b6b7a">account · recipes · shopping · plans · timelines · ask</text>
 
   <!-- Cognito -->
   <rect x="208" y="170" width="188" height="38" rx="8" fill="#eef4fa" stroke="#9bb6d2" stroke-width="1.2"/>
@@ -105,7 +105,7 @@
   <text x="620" y="510" text-anchor="middle" font-size="10.5" fill="#5b6b7a">OpenAPI targets · interceptor</text>
 
   <rect x="780" y="470" width="228" height="56" rx="8" fill="#fff" stroke="#1F7A6B" stroke-width="1.5"/>
-  <text x="894" y="493" text-anchor="middle" font-size="14" font-weight="600" fill="#1a2a38">Mealr APIs</text>
+  <text x="894" y="493" text-anchor="middle" font-size="14" font-weight="600" fill="#1a2a38">Mealr APIs · Web Search</text>
   <text x="894" y="510" text-anchor="middle" font-size="10.5" fill="#5b6b7a">recipes · kb · shopping · meal plans</text>
 
   <rect x="40" y="534" width="160" height="22" rx="6" fill="#e3f1ec" stroke="#9cc9bb"/>
